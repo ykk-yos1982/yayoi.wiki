@@ -32,5 +32,8 @@
 ### 課題の置き場所  
 * [【教材】Phase2](http://noel.yayoi-kk.co.jp/FASTUX/src/tree/master/FrontEngTraining/1_TeachingMaterials/Phase2)  
 →Readmeファイルに課題の説明を記載しています  
- ※ただし、今回はSassのトレーニングを実施していないため、Sassの利用は必須ではありません  
+※ただし、今回はSassのトレーニングを実施していないため、Sassの利用は必須ではありません  
+ 「myportal_login_[画面サイズ].png」を参考に作成してください。  
+  今回のトレーニングでは、「myaccount_[画面サイズ].png」は作成対象外とします。  
+
 * [【模範解答】Phase2](http://noel.yayoi-kk.co.jp/FASTUX/src/tree/master/FrontEngTraining/2_ModelAnswers/Phase2)  
