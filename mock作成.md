@@ -14,12 +14,10 @@
 ### 課題の内容  
 1. コンポーネント設計と標準部品の使い方の説明  
 1. mock実装  
-  以下いずれかの画面のmockを作成する。画面はいずれもレスポンシブ対応したもの  
+  以下の画面のmockを作成する。画面はいずれもレスポンシブ対応したもの  
   mockの作成は共通部品を使う  
   1. マイポータルログイン画面  
     ・・・テキストフィールド、ボタン、リンク等、頻出のコンポーネントを使って構成された画面。コンポーネントが少な目のため、難易度は低め  
-  1. マイアカウント入力画面  
-    ・・・テキストフィールド、チェックボックス、ラジオボタン等、入力項目に特化した画面  
 
 #### 課題のポイント  
 * レビューの観点は、以下の観点で行う  
@@ -30,3 +28,8 @@
 
 #### 課題の制約  
 ~~*  スタイルシートの記載はSass（SCSS）で行う~~  
+
+### 課題の置き場所  
+* [【教材】Phase2](http://noel.yayoi-kk.co.jp/FASTUX/src/tree/master/FrontEngTraining/1_TeachingMaterials/Phase2)  
+→Readmeファイルに課題の説明を記載しています  
+* [【模範解答】Phase2](http://noel.yayoi-kk.co.jp/FASTUX/src/tree/master/FrontEngTraining/2_ModelAnswers/Phase2)  
