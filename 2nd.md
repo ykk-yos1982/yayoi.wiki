@@ -6,7 +6,6 @@
 1. 7/10～7/14  
     * [レスポンシブ対応（コンテンツなし）画面作成](https://github.com/ykk-yos1982/yayoi/wiki/レスポンシブ対応（コンテンツなし）画面作成)    
     * [セレクタのトレーニング](https://github.com/ykk-yos1982/yayoi/wiki/セレクタのトレーニング)  
-1.  フェーズ2  
     * [mock作成](https://github.com/ykk-yos1982/yayoi/wiki/mock作成)  
 
 ---  
